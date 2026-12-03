@@ -1,0 +1,226 @@
+file_name,positive_score,negative_score,best_prompt,status
+robot_0199783a97db2d41.jpg,0.0066,0.9934,a mechanical spare part or bearing,Irrelevant
+robot_040100d7a66e8493.jpg,0.9174,0.0826,a photograph of an industrial robotic arm,Relevant
+robot_049ea7083012dc5b.jpg,0.2233,0.7767,an electronic circuit board,Irrelevant
+robot_04da4d1fc6255ec9.jpg,0.7868,0.2132,a photograph of an industrial robotic arm,Relevant
+robot_052ded53e8f7a584.jpg,0.0911,0.9089,an electronic circuit board,Irrelevant
+robot_05ec5f876c7cc41c.jpg,0.8921,0.1079,a photograph of an industrial robotic arm,Relevant
+robot_06800b7d2e64a0ad.jpg,0.5205,0.4795,an articulated industrial robot manipulator,Relevant
+robot_06c231c7ef42cfbf.jpg,0.9602,0.0398,a photograph of an industrial robotic arm,Relevant
+robot_0824d160c4620c55.jpg,0.7875,0.2125,an industrial robot arm on an assembly line,Relevant
+robot_083502c7af9b6fa0.jpg,0.8783,0.1217,an articulated industrial robot manipulator,Relevant
+robot_093cfcac0eb29b3e.jpg,0.9111,0.0889,an articulated industrial robot manipulator,Relevant
+robot_09de904e1b1c505a.jpg,0.0283,0.9717,a mechanical spare part or bearing,Irrelevant
+robot_0c4cb277b749a8b1.jpg,0.6495,0.3505,a photograph of an industrial robotic arm,Relevant
+robot_0d11ca175ad31a75.jpg,0.7303,0.2697,an industrial robot arm on an assembly line,Relevant
+robot_0e2c177be6bf95da.jpg,0.9578,0.0422,a photograph of an industrial robotic arm,Relevant
+robot_0f212747a548d8c9.jpg,0.1877,0.8123,a truck or construction vehicle,Irrelevant
+robot_0fca201dfee326f6.jpg,0.8203,0.1797,an articulated industrial robot manipulator,Relevant
+robot_101822f7204202b9.jpg,0.9756,0.0244,a photograph of an industrial robotic arm,Relevant
+robot_108e02235478e61e.jpg,0.0048,0.9952,a photograph of a building or street,Irrelevant
+robot_114161fb4c2a92b7.jpg,0.8058,0.1942,an articulated industrial robot manipulator,Relevant
+robot_118562b026e7882c.jpg,0.9892,0.0108,a photograph of an industrial robotic arm,Relevant
+robot_11a9661485a839a7.jpg,0.6317,0.3683,industrial machinery without a robotic arm,Relevant
+robot_122c7ed7d81e21ac.jpg,0.2914,0.7086,industrial machinery without a robotic arm,Irrelevant
+robot_13e666c5f5c030c5.jpg,0.7883,0.2117,an articulated industrial robot manipulator,Relevant
+robot_141c2381f382e7fd.jpg,0.005,0.995,a photograph of a building or street,Irrelevant
+robot_14abb6068c05c386.jpg,0.6325,0.3675,an articulated industrial robot manipulator,Relevant
+robot_15f4a4c38c43f400.jpg,0.9314,0.0686,a photograph of an industrial robotic arm,Relevant
+robot_160df9227007ee38.jpg,0.972,0.028,a photograph of an industrial robotic arm,Relevant
+robot_16147888d57f0c7f.jpg,0.2923,0.7077,industrial machinery without a robotic arm,Irrelevant
+robot_1647046d1e4e8a87.jpg,0.9775,0.0225,a photograph of an industrial robotic arm,Relevant
+robot_1685137e011b3347.jpg,0.7948,0.2052,a photograph of an industrial robotic arm,Relevant
+robot_1860da1965fba72f.jpg,0.8989,0.1011,an industrial robot arm on an assembly line,Relevant
+robot_18b04cf7a3cb6862.jpg,0.7368,0.2632,an articulated industrial robot manipulator,Relevant
+robot_18e94c7d063cae05.jpg,0.8948,0.1052,a photograph of an industrial robotic arm,Relevant
+robot_19d71aae9f14f907.jpg,0.7389,0.2611,a photograph of an industrial robotic arm,Relevant
+robot_1a25ef90caebb117.jpg,0.971,0.029,an articulated industrial robot manipulator,Relevant
+robot_1ad6450d1ba42baf.jpg,0.8891,0.1109,an articulated industrial robot manipulator,Relevant
+robot_1cfabfd2315da121.jpg,0.2094,0.7906,an electronic circuit board,Irrelevant
+robot_1d3fdf6f7cfd405b.jpg,0.7094,0.2906,an articulated industrial robot manipulator,Relevant
+robot_1d44c389f66ca880.jpg,0.7835,0.2165,an articulated industrial robot manipulator,Relevant
+robot_1e11fa1b70c0040b.jpg,0.8422,0.1578,an articulated industrial robot manipulator,Relevant
+robot_1e450717367b1c65.jpg,0.9284,0.0716,a photograph of an industrial robotic arm,Relevant
+robot_20266ed286a9c86a.jpg,0.043,0.957,a truck or construction vehicle,Irrelevant
+robot_22512654df8ad71c.jpg,0.0,1.0,a photograph of a car,Irrelevant
+robot_22b30a357fdb1631.jpg,0.9518,0.0482,a photograph of an industrial robotic arm,Relevant
+robot_24e02f0ca067e377.jpg,0.6782,0.3218,a photograph of an industrial robotic arm,Relevant
+robot_25b1929e777394f6.jpg,0.0014,0.9986,a photograph of a car,Irrelevant
+robot_26fd9a6a6dde2b72.jpg,0.0986,0.9014,a drawing or computer generated illustration,Irrelevant
+robot_280604dc8578db55.jpg,0.6598,0.3402,an articulated industrial robot manipulator,Relevant
+robot_29f742ce24dc2748.jpg,0.8159,0.1841,an articulated industrial robot manipulator,Relevant
+robot_2b3296144a81aca5.jpg,0.1752,0.8248,a photograph of a person,Irrelevant
+robot_2de6d1a4fd158bc4.jpg,0.6469,0.3531,a robotic welding arm in a factory,Relevant
+robot_2f0b44f9c141e3f4.jpg,0.3422,0.6578,industrial machinery without a robotic arm,Irrelevant
+robot_3017e7d8bc677ef9.jpg,0.8987,0.1013,an industrial robot arm on an assembly line,Relevant
+robot_30185b1580bfac94.jpg,0.9864,0.0136,an articulated industrial robot manipulator,Relevant
+robot_3023502e26ffd64f.jpg,0.9606,0.0394,a photograph of an industrial robotic arm,Relevant
+robot_311fa0f3b10b2640.jpg,0.6435,0.3565,an articulated industrial robot manipulator,Relevant
+robot_3134eb17b70ff263.jpg,0.0006,0.9994,a photograph of a building or street,Irrelevant
+robot_3329871c76b5a34a.jpg,0.2873,0.7127,industrial machinery without a robotic arm,Irrelevant
+robot_334274d55d82272c.jpg,0.9298,0.0702,a photograph of an industrial robotic arm,Relevant
+robot_34cf26c3d31c456e.jpg,0.4985,0.5015,an articulated industrial robot manipulator,Irrelevant
+robot_35a1004ae4aa39cc.jpg,0.5836,0.4164,industrial machinery without a robotic arm,Relevant
+robot_35aa7b4d13c0e4d6.jpg,0.7557,0.2443,a photograph of an industrial robotic arm,Relevant
+robot_35d576e98e750821.jpg,0.3477,0.6523,a truck or construction vehicle,Irrelevant
+robot_362feedc877ce747.jpg,0.8856,0.1144,an articulated industrial robot manipulator,Relevant
+robot_36b5f74ca9d1617f.jpg,0.0001,0.9999,a photograph of a car,Irrelevant
+robot_3aa1dc0110158851.jpg,0.7515,0.2485,an articulated industrial robot manipulator,Relevant
+robot_3abed423deb56750.jpg,0.9132,0.0868,an articulated industrial robot manipulator,Relevant
+robot_3adafce273ae29cf.jpg,0.8493,0.1507,a photograph of an industrial robotic arm,Relevant
+robot_3ae7416a6bfd1034.jpg,0.011,0.989,a photograph of a building or street,Irrelevant
+robot_3c5d44682fbecf7f.jpg,0.8045,0.1955,a photograph of an industrial robotic arm,Relevant
+robot_3f895bd48ad277f5.jpg,0.9541,0.0459,a photograph of an industrial robotic arm,Relevant
+robot_400f83805757128e.jpg,0.0001,0.9999,a photograph of a car,Irrelevant
+robot_404e5b42f25efd78.jpg,0.8839,0.1161,an industrial robot arm on an assembly line,Relevant
+robot_423ac0e45bf50e1c.jpg,0.8597,0.1403,a photograph of an industrial robotic arm,Relevant
+robot_4285a01c5e6f429b.jpg,0.7618,0.2382,an articulated industrial robot manipulator,Relevant
+robot_428d1e03edc46ed6.jpg,0.5617,0.4383,a photograph of an industrial robotic arm,Relevant
+robot_42bd05540fe3ad12.jpg,0.9152,0.0848,an industrial robot arm on an assembly line,Relevant
+robot_44131d8cfcc531d3.jpg,0.0002,0.9998,a photograph of a building or street,Irrelevant
+robot_4640691254e7bb66.jpg,0.7172,0.2828,a photograph of an industrial robotic arm,Relevant
+robot_4665edc1aa1b996e.jpg,0.0432,0.9568,an electronic circuit board,Irrelevant
+robot_4808f0106b9311bc.jpg,0.7724,0.2276,a photograph of an industrial robotic arm,Relevant
+robot_4845c6925b193e1d.jpg,0.823,0.177,a photograph of an industrial robotic arm,Relevant
+robot_4b3350e45b21948b.jpg,0.6574,0.3426,an articulated industrial robot manipulator,Relevant
+robot_4c996d9aaa70602d.jpg,0.9388,0.0612,an industrial robot arm on an assembly line,Relevant
+robot_4f238b5bd5ce4ca8.jpg,0.0853,0.9147,industrial machinery without a robotic arm,Irrelevant
+robot_5155bd2a50a4ecdb.jpg,0.821,0.179,an articulated industrial robot manipulator,Relevant
+robot_527720cc0e9d96c8.jpg,0.5499,0.4501,an articulated industrial robot manipulator,Relevant
+robot_53107bc57f2d1639.jpg,0.2315,0.7685,an electronic circuit board,Irrelevant
+robot_5342fa6d337aad7a.jpg,0.0002,0.9998,a photograph of a building or street,Irrelevant
+robot_5442f6c39cf0eb6c.jpg,0.3027,0.6973,a photograph of a person,Irrelevant
+robot_54fe9787bbd3da83.jpg,0.1768,0.8232,an electronic circuit board,Irrelevant
+robot_566a25dbf6bfc0f1.jpg,0.8774,0.1226,an industrial robot arm on an assembly line,Relevant
+robot_56f1e156ecd861ab.jpg,0.0016,0.9984,a photograph of a building or street,Irrelevant
+robot_58d6eeba3457feaa.jpg,0.0419,0.9581,a photograph of a person,Irrelevant
+robot_5a9a7a198b31a556.jpg,0.9754,0.0246,an articulated industrial robot manipulator,Relevant
+robot_5af396f8aa0d9723.jpg,0.904,0.096,an articulated industrial robot manipulator,Relevant
+robot_5b3a9b1b208b15ea.jpg,0.9823,0.0177,a photograph of an industrial robotic arm,Relevant
+robot_5cb6b339635ff09b.jpg,0.0366,0.9634,a photograph of a person,Irrelevant
+robot_5f35e1880be51995.jpg,0.0877,0.9123,a truck or construction vehicle,Irrelevant
+robot_62ab327dadfd79ce.jpg,0.2508,0.7492,an electronic circuit board,Irrelevant
+robot_6317c00b96482c70.jpg,0.9924,0.0076,a photograph of an industrial robotic arm,Relevant
+robot_64ef2a0961bfaec9.jpg,0.0484,0.9516,a photograph of a building or street,Irrelevant
+robot_64f22e8d3b5fe071.jpg,0.9228,0.0772,a photograph of an industrial robotic arm,Relevant
+robot_6542e61001579326.jpg,0.9126,0.0874,a photograph of an industrial robotic arm,Relevant
+robot_672e9bf445f7b9ea.jpg,0.8759,0.1241,an articulated industrial robot manipulator,Relevant
+robot_67f5d9e65107cf78.jpg,0.9231,0.0769,a photograph of an industrial robotic arm,Relevant
+robot_6897582dd2718261.jpg,0.8707,0.1293,an articulated industrial robot manipulator,Relevant
+robot_6a4cd720c5e88970.jpg,0.942,0.058,an industrial robot arm on an assembly line,Relevant
+robot_6b5ef1bce0de3f04.jpg,0.9005,0.0995,a photograph of an industrial robotic arm,Relevant
+robot_6ccbe8e3db934b5b.jpg,0.5927,0.4073,an articulated industrial robot manipulator,Relevant
+robot_6ccfa96cbc12ff87.jpg,0.0189,0.9811,a photograph of a person,Irrelevant
+robot_6df6ea6b57313110.jpg,0.8137,0.1863,an articulated industrial robot manipulator,Relevant
+robot_6f61b32ab8a06309.jpg,0.8408,0.1592,an articulated industrial robot manipulator,Relevant
+robot_705afa8da5bdfbb1.jpg,0.0012,0.9988,a photograph of a building or street,Irrelevant
+robot_714b073336a5320c.jpg,0.019,0.981,a photograph of a person,Irrelevant
+robot_71d48f45dd766dd4.jpg,0.5432,0.4568,an industrial robot arm on an assembly line,Relevant
+robot_73a8220044ac6d70.jpg,0.1581,0.8419,an electronic circuit board,Irrelevant
+robot_75b5c141a42614ca.jpg,0.893,0.107,an articulated industrial robot manipulator,Relevant
+robot_75c9de3ad0d5829d.jpg,0.8397,0.1603,an industrial robot arm on an assembly line,Relevant
+robot_75ccc247906023d7.jpg,0.9367,0.0633,an industrial robot arm on an assembly line,Relevant
+robot_79fabee0af4a827c.jpg,0.0262,0.9738,a photograph of a person,Irrelevant
+robot_7a4545a7ca1deaa1.jpg,0.7342,0.2658,an articulated industrial robot manipulator,Relevant
+robot_7abd44f0f43e1175.jpg,0.7657,0.2343,a photograph of an industrial robotic arm,Relevant
+robot_7b5fbe7bbb3591f5.jpg,0.9037,0.0963,an articulated industrial robot manipulator,Relevant
+robot_7c0a438c0bdb2273.jpg,0.9627,0.0373,a photograph of an industrial robotic arm,Relevant
+robot_7c98c35f945c32d4.jpg,0.0391,0.9609,an electronic circuit board,Irrelevant
+robot_7fae22add647c977.jpg,0.0073,0.9927,a photograph of a building or street,Irrelevant
+robot_808248724ba0e247.jpg,0.0018,0.9982,a photograph of a car,Irrelevant
+robot_81796e6e86ae82e9.jpg,0.9667,0.0333,a photograph of an industrial robotic arm,Relevant
+robot_839d81aaa012bbaf.jpg,0.693,0.307,a photograph of an industrial robotic arm,Relevant
+robot_854a491d8dd1ba00.jpg,0.8969,0.1031,an articulated industrial robot manipulator,Relevant
+robot_86b789674f7099ef.jpg,0.6356,0.3644,a photograph of an industrial robotic arm,Relevant
+robot_8c706881f79f1a0c.jpg,0.6836,0.3164,an articulated industrial robot manipulator,Relevant
+robot_8ccb4159bcb9a903.jpg,0.7254,0.2746,a photograph of an industrial robotic arm,Relevant
+robot_8de8a74aa3c0c9c5.jpg,0.326,0.674,a drawing or computer generated illustration,Irrelevant
+robot_8e7e46a7984b1765.jpg,0.8089,0.1911,a photograph of an industrial robotic arm,Relevant
+robot_8f788d9d04e660bd.jpg,0.9704,0.0296,a photograph of an industrial robotic arm,Relevant
+robot_8fe7a0085c605518.jpg,0.8086,0.1914,an industrial robot arm on an assembly line,Relevant
+robot_90fcb5d6bd11dd23.jpg,0.0021,0.9979,a mechanical spare part or bearing,Irrelevant
+robot_9708de6bc3a0c470.jpg,0.0147,0.9853,a photograph of a building or street,Irrelevant
+robot_970fe5fd5a20aa39.jpg,0.6127,0.3873,industrial machinery without a robotic arm,Relevant
+robot_986b53f7c3a80f60.jpg,0.6077,0.3923,an articulated industrial robot manipulator,Relevant
+robot_9a5801a375198cbc.jpg,0.9286,0.0714,an articulated industrial robot manipulator,Relevant
+robot_9bae9349ad743680.jpg,0.5833,0.4167,industrial machinery without a robotic arm,Relevant
+robot_9c1696f5dc904c72.jpg,0.0002,0.9998,a photograph of a car,Irrelevant
+robot_9efb131c73b15284.jpg,0.8829,0.1171,a photograph of an industrial robotic arm,Relevant
+robot_a0c2b9776e8219c4.jpg,0.0009,0.9991,a photograph of a car,Irrelevant
+robot_a33f69ac7722b9b7.jpg,0.0322,0.9678,a photograph of a building or street,Irrelevant
+robot_a374a087e36998e8.jpg,0.3263,0.6737,a truck or construction vehicle,Irrelevant
+robot_a3ce8c53b91753a4.jpg,0.9387,0.0613,an articulated industrial robot manipulator,Relevant
+robot_a3f382ba1f1445ff.jpg,0.7447,0.2553,an articulated industrial robot manipulator,Relevant
+robot_a45abd94b91934b5.jpg,0.9393,0.0607,a photograph of an industrial robotic arm,Relevant
+robot_a48c3f1f46f61570.jpg,0.9818,0.0182,a photograph of an industrial robotic arm,Relevant
+robot_a5ea83f99f28da34.jpg,0.989,0.011,an articulated industrial robot manipulator,Relevant
+robot_a73e1a942b5f556f.jpg,0.9472,0.0528,a photograph of an industrial robotic arm,Relevant
+robot_a90d1724dff25823.jpg,0.6847,0.3153,an articulated industrial robot manipulator,Relevant
+robot_a91456201ebab6a5.jpg,0.1865,0.8135,a drawing or computer generated illustration,Irrelevant
+robot_a9fe16ddb0d4b6f8.jpg,0.961,0.039,an articulated industrial robot manipulator,Relevant
+robot_ab7445de345811df.jpg,0.5634,0.4366,an industrial robot arm on an assembly line,Relevant
+robot_ac2fb2c30cd768f4.jpg,0.0073,0.9927,a photograph of a building or street,Irrelevant
+robot_b03acc9828ae586c.jpg,0.9672,0.0328,a photograph of an industrial robotic arm,Relevant
+robot_b38ba1924e472b87.jpg,0.9095,0.0905,a photograph of an industrial robotic arm,Relevant
+robot_b55555308175c547.jpg,0.6349,0.3651,an articulated industrial robot manipulator,Relevant
+robot_b55a44cb13b59a3c.jpg,0.9357,0.0643,an industrial robot arm on an assembly line,Relevant
+robot_b68fe50adf70a7a7.jpg,0.7864,0.2136,an articulated industrial robot manipulator,Relevant
+robot_b7087c8ea45e5b22.jpg,0.0114,0.9886,a photograph of a car,Irrelevant
+robot_b7635dc9d6a6fb7c.jpg,0.0881,0.9119,a photograph of a person,Irrelevant
+robot_b7c0f9d4da21e782.jpg,0.96,0.04,a photograph of an industrial robotic arm,Relevant
+robot_b7dde0411bca314a.jpg,0.0785,0.9215,a truck or construction vehicle,Irrelevant
+robot_b7e5296b3bc75f98.jpg,0.0205,0.9795,a mechanical spare part or bearing,Irrelevant
+robot_b854f2a92a10ad18.jpg,0.5648,0.4352,a photograph of an industrial robotic arm,Relevant
+robot_b9639c8bb3095a91.jpg,0.0066,0.9934,a photograph of a building or street,Irrelevant
+robot_b97c381fc0afdf0b.jpg,0.7772,0.2228,an articulated industrial robot manipulator,Relevant
+robot_bb5a4dbf55f5070c.jpg,0.5152,0.4848,a photograph of an industrial robotic arm,Relevant
+robot_bbe0f56c0a8d779d.jpg,0.9054,0.0946,an articulated industrial robot manipulator,Relevant
+robot_bd553e9df247dd8f.jpg,0.9529,0.0471,an industrial robot arm on an assembly line,Relevant
+robot_be681c7aca3acee8.jpg,0.9848,0.0152,a photograph of an industrial robotic arm,Relevant
+robot_be704d8087252bed.jpg,0.0048,0.9952,a mechanical spare part or bearing,Irrelevant
+robot_bee98b6925c116d4.jpg,0.9607,0.0393,an articulated industrial robot manipulator,Relevant
+robot_bfda2774564d1e6b.jpg,0.8031,0.1969,a photograph of an industrial robotic arm,Relevant
+robot_c0150c11f1002595.jpg,0.8204,0.1796,an articulated industrial robot manipulator,Relevant
+robot_c17a7c31454a22c8.jpg,0.9038,0.0962,a photograph of an industrial robotic arm,Relevant
+robot_c3a2d6123243c437.jpg,0.9321,0.0679,a photograph of an industrial robotic arm,Relevant
+robot_c5e4f04c58ff86df.jpg,0.1451,0.8549,a photograph of a building or street,Irrelevant
+robot_c6677c2c6f1502bd.jpg,0.0933,0.9067,an electronic circuit board,Irrelevant
+robot_c76ac8f39aeb9f56.jpg,0.9231,0.0769,an articulated industrial robot manipulator,Relevant
+robot_c87583873deed9ff.jpg,0.7593,0.2407,a photograph of an industrial robotic arm,Relevant
+robot_c9daab12470c62bb.jpg,0.9711,0.0289,an industrial robot arm on an assembly line,Relevant
+robot_cd820083cc626505.jpg,0.9099,0.0901,an articulated industrial robot manipulator,Relevant
+robot_d02cc060eb5f81a8.jpg,0.6587,0.3413,a photograph of an industrial robotic arm,Relevant
+robot_d0598ff3eeac24e5.jpg,0.1529,0.8471,a truck or construction vehicle,Irrelevant
+robot_d0d14e8f95b787b2.jpg,0.9491,0.0509,a photograph of an industrial robotic arm,Relevant
+robot_d1b8749806b0fcc0.jpg,0.0473,0.9527,an electronic circuit board,Irrelevant
+robot_d3bc09c04c4d97f4.jpg,0.0089,0.9911,a mechanical spare part or bearing,Irrelevant
+robot_d56140f1613233dd.jpg,0.9044,0.0956,a photograph of an industrial robotic arm,Relevant
+robot_d662aa05d9b62300.jpg,0.0037,0.9963,a mechanical spare part or bearing,Irrelevant
+robot_d8e42bafe3320075.jpg,0.6946,0.3054,an articulated industrial robot manipulator,Relevant
+robot_da97041f993e2432.jpg,0.0773,0.9227,a photograph of a building or street,Irrelevant
+robot_dba1fc38229ffb39.jpg,0.2787,0.7213,industrial machinery without a robotic arm,Irrelevant
+robot_dc4dada41c7488d6.jpg,0.678,0.322,a photograph of an industrial robotic arm,Relevant
+robot_dcf1fb38a0ad6486.jpg,0.7317,0.2683,an industrial robot arm on an assembly line,Relevant
+robot_dee6299429b5fbed.jpg,0.9464,0.0536,an articulated industrial robot manipulator,Relevant
+robot_df4696d007b2393b.jpg,0.9556,0.0444,a robotic welding arm in a factory,Relevant
+robot_e405f41281d3d7ac.jpg,0.3729,0.6271,industrial machinery without a robotic arm,Irrelevant
+robot_e4b6e96fdcb3884c.jpg,0.735,0.265,a photograph of an industrial robotic arm,Relevant
+robot_e4e70485e67a26a1.jpg,0.917,0.083,a photograph of an industrial robotic arm,Relevant
+robot_e4fcffceeb6b043d.jpg,0.5427,0.4573,a photograph of an industrial robotic arm,Relevant
+robot_e6ed6f17a4cced02.jpg,0.7746,0.2254,a photograph of an industrial robotic arm,Relevant
+robot_e77b236afe0ba262.jpg,0.9581,0.0419,a photograph of an industrial robotic arm,Relevant
+robot_e834c7a951a2e763.jpg,0.9949,0.0051,a photograph of an industrial robotic arm,Relevant
+robot_e9621718cfb1f3a3.jpg,0.7987,0.2013,an industrial robot arm on an assembly line,Relevant
+robot_e9a3d0c631222bf6.jpg,0.9112,0.0888,a photograph of an industrial robotic arm,Relevant
+robot_edd003a13c870e8e.jpg,0.0002,0.9998,a photograph of a car,Irrelevant
+robot_f1cd494d7bbce8a2.jpg,0.0049,0.9951,a truck or construction vehicle,Irrelevant
+robot_f4c45089967d0864.jpg,0.7932,0.2068,an articulated industrial robot manipulator,Relevant
+robot_f877930bd34aecca.jpg,0.8352,0.1648,a photograph of an industrial robotic arm,Relevant
+robot_f88b1a381afc3801.jpg,0.9067,0.0933,a photograph of an industrial robotic arm,Relevant
+robot_f96230c1fa7593a7.jpg,0.662,0.338,a photograph of an industrial robotic arm,Relevant
+robot_fab85516038c77b1.jpg,0.8848,0.1152,an industrial robot arm on an assembly line,Relevant
+robot_fb773c88fd283f7e.jpg,0.8636,0.1364,an articulated industrial robot manipulator,Relevant
+robot_fc8ba693d8ac3817.jpg,0.0698,0.9302,a photograph of a person,Irrelevant
+robot_fdc8fe21f1d186fd.jpg,0.0019,0.9981,a mechanical spare part or bearing,Irrelevant
+robot_fe64257ffd565529.jpg,0.0192,0.9808,a truck or construction vehicle,Irrelevant
+robot_ff8c1faf048e0834.jpg,0.6198,0.3802,a photograph of an industrial robotic arm,Relevant
