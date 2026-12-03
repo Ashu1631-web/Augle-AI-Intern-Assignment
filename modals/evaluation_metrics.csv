@@ -1,0 +1,14 @@
+Metric,Value
+mAP_50_95,0.056458868002993684
+mAP_50,0.28486582199015387
+mAP_75,0.0
+Precision,0.11392405063291139
+Recall,0.6666666666666666
+F1_Score,0.19459459459459455
+True_Positives,18.0
+False_Positives,140.0
+False_Negatives,9.0
+Test_Images,23.0
+Best_Epoch,14.0
+Best_Validation_Loss,0.6084604263305664
+Epochs_Completed,21.0
