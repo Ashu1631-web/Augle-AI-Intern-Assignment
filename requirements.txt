@@ -1,0 +1,16 @@
+# Proposed Python 3.11 environment; pinned direct dependencies, not the original Colab lock.
+# Use capture_requirements.py in the original Colab runtime for exact installed versions.
+torch==2.6.0
+torchvision==0.21.0
+numpy==1.26.4
+pandas==2.2.3
+Pillow==11.2.1
+opencv-python-headless==4.11.0.86
+pycocotools==2.0.8
+playwright==1.51.0
+transformers==4.51.3
+sentence-transformers==4.1.0
+faiss-cpu==1.10.0
+tensorboard==2.19.0
+matplotlib==3.10.1
+tqdm==4.67.1
