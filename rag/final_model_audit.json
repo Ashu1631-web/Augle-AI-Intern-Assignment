@@ -1,0 +1,67 @@
+{
+  "question": "Compare the custom CNN and Faster R-CNN using mAP, precision, recall and false positives. Explain the main limitations.",
+  "retrieved_sources": [
+    "Final Model Comparison",
+    "Training Epoch 1",
+    "Training Epoch 2",
+    "Training Epoch 5",
+    "Training Epoch 6"
+  ],
+  "comparison": [
+    {
+      "Metric": "mAP_50_95",
+      "Faster_R_CNN": 0.19030738198436659,
+      "Custom_CNN": 0.056458868002993684,
+      "Difference": -0.1338485139813729
+    },
+    {
+      "Metric": "mAP_50",
+      "Faster_R_CNN": 0.4326595670130473,
+      "Custom_CNN": 0.28486582199015387,
+      "Difference": -0.14779374502289344
+    },
+    {
+      "Metric": "mAP_75",
+      "Faster_R_CNN": 0.13057596345253503,
+      "Custom_CNN": 0.0,
+      "Difference": -0.13057596345253503
+    },
+    {
+      "Metric": "Precision",
+      "Faster_R_CNN": 0.3611111111111111,
+      "Custom_CNN": 0.11392405063291139,
+      "Difference": -0.24718706047819972
+    },
+    {
+      "Metric": "Recall",
+      "Faster_R_CNN": 0.48148148148148145,
+      "Custom_CNN": 0.6666666666666666,
+      "Difference": 0.18518518518518517
+    },
+    {
+      "Metric": "F1_Score",
+      "Faster_R_CNN": 0.4126984126984127,
+      "Custom_CNN": 0.19459459459459455,
+      "Difference": -0.21810381810381813
+    },
+    {
+      "Metric": "True_Positives",
+      "Faster_R_CNN": 13.0,
+      "Custom_CNN": 18.0,
+      "Difference": 5.0
+    },
+    {
+      "Metric": "False_Positives",
+      "Faster_R_CNN": 23.0,
+      "Custom_CNN": 140.0,
+      "Difference": 117.0
+    },
+    {
+      "Metric": "False_Negatives",
+      "Faster_R_CNN": 14.0,
+      "Custom_CNN": 9.0,
+      "Difference": -5.0
+    }
+  ],
+  "answer": "The comparison between the Custom CNN and Faster R-CNN based on their performance in terms of mAP (mean Average Precision), precision, recall, and false positives is as follows:\n\n### Metrics Comparison:\n- **mAP**: The Custom CNN achieves an mAP of 0.056459 compared to the Faster R-CNN's mAP of 0.190307. This indicates that while the Custom CNN has better recall (as seen by its high Recall score of 0.666667), it performs worse overall due to lower precision.\n  \n- **Precision**: The Custom CNN has a precision of 0.113924, which is significantly lower than the Faster R-CNN's precision of 0.361111. Lower precision means fewer true positive predictions relative to the number of predicted objects.\n\n- **Recall**: The Custom CNN has a Recall of 0.666667, indicating that it correctly identifies most of the actual objects present in the test images. However, this comes at the cost of having many false negatives (missing some actual objects).\n\n- **False Positives**: Both models have a significant number of false positives. The Custom CNN has 140 false positives out of 23 test images, whereas the Faster R-CNN has 23 false positives out of 23 test images. This suggests that both models struggle with overfitting or misclassification.\n\n### Main Limitations:\n1. **Overfitting**: The Custom CNN shows a much higher number of false positives (140 vs 23) compared to the Faster R-CNN, indicating potential overfitting issues where the model learns to predict more instances than actually exist in the data.\n\n2. **Performance Trade-off**: While the Custom CNN excels in recall (high Recall score of 0.666667), it suffers from low precision (Precision of 0.113924). This trade-off makes it difficult for the model to achieve good overall performance across different evaluation metrics.\n\n3. **Evaluation Metrics**: The use of manually generated annotations might introduce biases or inaccuracies, affecting the reliability of the results. Automated annotation tools could provide more consistent and accurate evaluations.\n\nIn summary, the Custom CNN demonstrates strong recall capabilities but falls short in precision and overall accuracy, leading to a higher number of false positives. The Faster"
+}

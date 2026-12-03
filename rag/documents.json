@@ -1,0 +1,742 @@
+[
+  {
+    "source": "COCO Dataset Summary",
+    "text": "Total images: 150. Total annotations: 183. Categories: [{'id': 1, 'name': 'robotic_arm', 'supercategory': 'industrial_robot'}]."
+  },
+  {
+    "source": "COCO Image 1",
+    "text": "Image ID: 1. Filename: robot_040100d7a66e8493.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 1, \"image_id\": 1, \"category_id\": 1, \"bbox\": [246.79, 6.5, 733.09, 675.09], \"area\": 494902.88, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 2",
+    "text": "Image ID: 2. Filename: robot_05ec5f876c7cc41c.jpg. Width: 1024. Height: 682. Object count: 1. Bounding box annotations: [{\"id\": 2, \"image_id\": 2, \"category_id\": 1, \"bbox\": [2.27, 2.32, 1017.7, 676.56], \"area\": 688537.25, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 3",
+    "text": "Image ID: 3. Filename: robot_06c231c7ef42cfbf.jpg. Width: 1536. Height: 2048. Object count: 3. Bounding box annotations: [{\"id\": 3, \"image_id\": 3, \"category_id\": 1, \"bbox\": [2.54, 381.88, 968.93, 1011.39], \"area\": 979962.59, \"iscrowd\": 0}, {\"id\": 4, \"image_id\": 3, \"category_id\": 1, \"bbox\": [854.69, 359.29, 676.1, 866.58], \"area\": 585892.39, \"iscrowd\": 0}, {\"id\": 5, \"image_id\": 3, \"category_id\": 1, \"bbox\": [3.37, 381.31, 966.98, 1362.7], \"area\": 1317706.43, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 4",
+    "text": "Image ID: 4. Filename: robot_0824d160c4620c55.jpg. Width: 681. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 6, \"image_id\": 4, \"category_id\": 1, \"bbox\": [113.32, 24.76, 404.68, 521.02], \"area\": 210846.94, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 5",
+    "text": "Image ID: 5. Filename: robot_083502c7af9b6fa0.jpg. Width: 768. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 7, \"image_id\": 5, \"category_id\": 1, \"bbox\": [98.09, 14.28, 492.68, 951.46], \"area\": 468761.23, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 6",
+    "text": "Image ID: 6. Filename: robot_093cfcac0eb29b3e.jpg. Width: 1024. Height: 979. Object count: 1. Bounding box annotations: [{\"id\": 8, \"image_id\": 6, \"category_id\": 1, \"bbox\": [38.65, 30.58, 922.58, 871.12], \"area\": 803679.28, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 7",
+    "text": "Image ID: 7. Filename: robot_0c4cb277b749a8b1.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 9, \"image_id\": 7, \"category_id\": 1, \"bbox\": [1.84, 28.6, 1019.46, 737.18], \"area\": 751519.98, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 8",
+    "text": "Image ID: 8. Filename: robot_0d11ca175ad31a75.jpg. Width: 1024. Height: 681. Object count: 1. Bounding box annotations: [{\"id\": 10, \"image_id\": 8, \"category_id\": 1, \"bbox\": [88.94, 3.32, 932.14, 673.73], \"area\": 628009.97, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 9",
+    "text": "Image ID: 9. Filename: robot_0e2c177be6bf95da.jpg. Width: 1023. Height: 675. Object count: 1. Bounding box annotations: [{\"id\": 11, \"image_id\": 9, \"category_id\": 1, \"bbox\": [3.21, 1.61, 1006.52, 669.95], \"area\": 674319.59, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 10",
+    "text": "Image ID: 10. Filename: robot_0fca201dfee326f6.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 12, \"image_id\": 10, \"category_id\": 1, \"bbox\": [2.99, 12.08, 1017.24, 620.92], \"area\": 631621.4, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 11",
+    "text": "Image ID: 11. Filename: robot_101822f7204202b9.jpg. Width: 682. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 13, \"image_id\": 11, \"category_id\": 1, \"bbox\": [150.29, 132.97, 420.99, 437.98], \"area\": 184385.96, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 12",
+    "text": "Image ID: 12. Filename: robot_114161fb4c2a92b7.jpg. Width: 683. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 14, \"image_id\": 12, \"category_id\": 1, \"bbox\": [60.66, 182.49, 463.28, 826.66], \"area\": 382976.52, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 13",
+    "text": "Image ID: 13. Filename: robot_118562b026e7882c.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 15, \"image_id\": 13, \"category_id\": 1, \"bbox\": [204.5, 0.79, 743.2, 679.27], \"area\": 504830.32, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 14",
+    "text": "Image ID: 14. Filename: robot_11a9661485a839a7.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 16, \"image_id\": 14, \"category_id\": 1, \"bbox\": [1.29, 39.3, 497.76, 327.4], \"area\": 162968.87, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 15",
+    "text": "Image ID: 15. Filename: robot_13e666c5f5c030c5.jpg. Width: 996. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 17, \"image_id\": 15, \"category_id\": 1, \"bbox\": [234.75, 27.32, 497.9, 935.72], \"area\": 465897.49, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 16",
+    "text": "Image ID: 16. Filename: robot_14abb6068c05c386.jpg. Width: 1024. Height: 723. Object count: 3. Bounding box annotations: [{\"id\": 18, \"image_id\": 16, \"category_id\": 1, \"bbox\": [114.0, 1.59, 346.5, 349.79], \"area\": 121203.46, \"iscrowd\": 0}, {\"id\": 19, \"image_id\": 16, \"category_id\": 1, \"bbox\": [591.96, 164.62, 412.43, 467.88], \"area\": 192970.89, \"iscrowd\": 0}, {\"id\": 20, \"image_id\": 16, \"category_id\": 1, \"bbox\": [122.48, 373.33, 317.27, 317.61], \"area\": 100768.66, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 17",
+    "text": "Image ID: 17. Filename: robot_15f4a4c38c43f400.jpg. Width: 1024. Height: 682. Object count: 1. Bounding box annotations: [{\"id\": 21, \"image_id\": 17, \"category_id\": 1, \"bbox\": [355.35, 196.08, 560.77, 482.79], \"area\": 270735.9, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 18",
+    "text": "Image ID: 18. Filename: robot_160df9227007ee38.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 22, \"image_id\": 18, \"category_id\": 1, \"bbox\": [3.38, 1.55, 1017.43, 763.66], \"area\": 776968.0, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 19",
+    "text": "Image ID: 19. Filename: robot_16147888d57f0c7f.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 23, \"image_id\": 19, \"category_id\": 1, \"bbox\": [249.59, 3.68, 507.25, 322.67], \"area\": 163676.62, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 20",
+    "text": "Image ID: 20. Filename: robot_1647046d1e4e8a87.jpg. Width: 1024. Height: 680. Object count: 1. Bounding box annotations: [{\"id\": 24, \"image_id\": 20, \"category_id\": 1, \"bbox\": [393.57, 86.28, 214.44, 331.71], \"area\": 71133.32, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 21",
+    "text": "Image ID: 21. Filename: robot_1685137e011b3347.jpg. Width: 4032. Height: 3024. Object count: 1. Bounding box annotations: [{\"id\": 25, \"image_id\": 21, \"category_id\": 1, \"bbox\": [349.32, 180.59, 3234.58, 2395.52], \"area\": 7748511.83, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 22",
+    "text": "Image ID: 22. Filename: robot_18b04cf7a3cb6862.jpg. Width: 4284. Height: 5712. Object count: 1. Bounding box annotations: [{\"id\": 26, \"image_id\": 22, \"category_id\": 1, \"bbox\": [1561.35, 748.18, 2707.3, 4074.48], \"area\": 11030816.36, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 23",
+    "text": "Image ID: 23. Filename: robot_18e94c7d063cae05.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 27, \"image_id\": 23, \"category_id\": 1, \"bbox\": [365.91, 211.86, 656.2, 333.59], \"area\": 218904.66, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 24",
+    "text": "Image ID: 24. Filename: robot_19d71aae9f14f907.jpg. Width: 1024. Height: 669. Object count: 1. Bounding box annotations: [{\"id\": 28, \"image_id\": 24, \"category_id\": 1, \"bbox\": [2.65, 36.36, 1018.17, 630.67], \"area\": 642126.97, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 25",
+    "text": "Image ID: 25. Filename: robot_1a25ef90caebb117.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 29, \"image_id\": 25, \"category_id\": 1, \"bbox\": [408.16, 45.09, 258.43, 479.28], \"area\": 123859.12, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 26",
+    "text": "Image ID: 26. Filename: robot_1ad6450d1ba42baf.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 30, \"image_id\": 26, \"category_id\": 1, \"bbox\": [91.47, 33.87, 827.3, 606.06], \"area\": 501394.52, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 27",
+    "text": "Image ID: 27. Filename: robot_1d3fdf6f7cfd405b.jpg. Width: 1024. Height: 744. Object count: 1. Bounding box annotations: [{\"id\": 31, \"image_id\": 27, \"category_id\": 1, \"bbox\": [269.08, 158.79, 586.06, 452.67], \"area\": 265289.73, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 28",
+    "text": "Image ID: 28. Filename: robot_1d44c389f66ca880.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 32, \"image_id\": 28, \"category_id\": 1, \"bbox\": [213.66, 134.27, 641.05, 467.29], \"area\": 299558.57, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 29",
+    "text": "Image ID: 29. Filename: robot_1e11fa1b70c0040b.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 33, \"image_id\": 29, \"category_id\": 1, \"bbox\": [233.41, 60.13, 596.42, 608.14], \"area\": 362710.29, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 30",
+    "text": "Image ID: 30. Filename: robot_1e450717367b1c65.jpg. Width: 1023. Height: 682. Object count: 1. Bounding box annotations: [{\"id\": 34, \"image_id\": 30, \"category_id\": 1, \"bbox\": [352.74, 92.49, 451.72, 421.95], \"area\": 190601.55, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 31",
+    "text": "Image ID: 31. Filename: robot_22b30a357fdb1631.jpg. Width: 1024. Height: 680. Object count: 2. Bounding box annotations: [{\"id\": 35, \"image_id\": 31, \"category_id\": 1, \"bbox\": [1.55, 21.19, 583.76, 656.79], \"area\": 383407.87, \"iscrowd\": 0}, {\"id\": 36, \"image_id\": 31, \"category_id\": 1, \"bbox\": [451.58, 75.8, 565.29, 602.21], \"area\": 340425.88, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 32",
+    "text": "Image ID: 32. Filename: robot_24e02f0ca067e377.jpg. Width: 1019. Height: 829. Object count: 1. Bounding box annotations: [{\"id\": 37, \"image_id\": 32, \"category_id\": 1, \"bbox\": [58.87, 21.49, 691.18, 533.34], \"area\": 368631.52, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 33",
+    "text": "Image ID: 33. Filename: robot_280604dc8578db55.jpg. Width: 1024. Height: 880. Object count: 1. Bounding box annotations: [{\"id\": 38, \"image_id\": 33, \"category_id\": 1, \"bbox\": [445.42, 97.25, 76.74, 336.94], \"area\": 25856.09, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 34",
+    "text": "Image ID: 34. Filename: robot_285c587137658d92.jpg. Width: 960. Height: 640. Object count: 1. Bounding box annotations: [{\"id\": 39, \"image_id\": 34, \"category_id\": 1, \"bbox\": [0.7, 147.27, 646.65, 451.74], \"area\": 292120.85, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 35",
+    "text": "Image ID: 35. Filename: robot_29f742ce24dc2748.jpg. Width: 1024. Height: 678. Object count: 1. Bounding box annotations: [{\"id\": 40, \"image_id\": 35, \"category_id\": 1, \"bbox\": [796.01, 232.52, 226.18, 442.98], \"area\": 100193.3, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 36",
+    "text": "Image ID: 36. Filename: robot_2de6d1a4fd158bc4.jpg. Width: 667. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 41, \"image_id\": 36, \"category_id\": 1, \"bbox\": [307.55, 0.73, 189.04, 582.12], \"area\": 110044.8, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 37",
+    "text": "Image ID: 37. Filename: robot_3017e7d8bc677ef9.jpg. Width: 1023. Height: 769. Object count: 1. Bounding box annotations: [{\"id\": 42, \"image_id\": 37, \"category_id\": 1, \"bbox\": [61.83, 1.12, 959.08, 763.79], \"area\": 732531.27, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 38",
+    "text": "Image ID: 38. Filename: robot_30185b1580bfac94.jpg. Width: 685. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 43, \"image_id\": 38, \"category_id\": 1, \"bbox\": [21.45, 73.2, 604.14, 900.24], \"area\": 543871.35, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 39",
+    "text": "Image ID: 39. Filename: robot_311fa0f3b10b2640.jpg. Width: 1023. Height: 685. Object count: 2. Bounding box annotations: [{\"id\": 44, \"image_id\": 39, \"category_id\": 1, \"bbox\": [432.2, 102.53, 425.4, 298.3], \"area\": 126898.4, \"iscrowd\": 0}, {\"id\": 45, \"image_id\": 39, \"category_id\": 1, \"bbox\": [308.82, 299.88, 359.11, 340.26], \"area\": 122191.57, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 40",
+    "text": "Image ID: 40. Filename: robot_35a1004ae4aa39cc.jpg. Width: 4284. Height: 5712. Object count: 1. Bounding box annotations: [{\"id\": 46, \"image_id\": 40, \"category_id\": 1, \"bbox\": [14.35, 712.23, 4236.34, 4330.55], \"area\": 18345701.71, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 41",
+    "text": "Image ID: 41. Filename: robot_35aa7b4d13c0e4d6.jpg. Width: 1024. Height: 663. Object count: 1. Bounding box annotations: [{\"id\": 47, \"image_id\": 41, \"category_id\": 1, \"bbox\": [375.35, 53.23, 582.99, 492.77], \"area\": 287281.7, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 42",
+    "text": "Image ID: 42. Filename: robot_362feedc877ce747.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 48, \"image_id\": 42, \"category_id\": 1, \"bbox\": [541.05, 421.24, 264.55, 259.65], \"area\": 68690.77, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 43",
+    "text": "Image ID: 43. Filename: robot_378fefb8dfda9ef3.jpg. Width: 960. Height: 720. Object count: 2. Bounding box annotations: [{\"id\": 49, \"image_id\": 43, \"category_id\": 1, \"bbox\": [1.81, 0.58, 651.43, 649.42], \"area\": 423055.25, \"iscrowd\": 0}, {\"id\": 50, \"image_id\": 43, \"category_id\": 1, \"bbox\": [3.29, 2.28, 951.44, 713.5], \"area\": 678847.98, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 44",
+    "text": "Image ID: 44. Filename: robot_3aa1dc0110158851.jpg. Width: 4284. Height: 5712. Object count: 1. Bounding box annotations: [{\"id\": 51, \"image_id\": 44, \"category_id\": 1, \"bbox\": [423.6, 1617.08, 1834.39, 2923.53], \"area\": 5362907.01, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 45",
+    "text": "Image ID: 45. Filename: robot_3abed423deb56750.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 52, \"image_id\": 45, \"category_id\": 1, \"bbox\": [87.49, 2.79, 843.28, 760.38], \"area\": 641214.16, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 46",
+    "text": "Image ID: 46. Filename: robot_3adafce273ae29cf.jpg. Width: 682. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 53, \"image_id\": 46, \"category_id\": 1, \"bbox\": [44.62, 83.72, 481.96, 892.63], \"area\": 430216.62, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 47",
+    "text": "Image ID: 47. Filename: robot_3c5d44682fbecf7f.jpg. Width: 1024. Height: 768. Object count: 2. Bounding box annotations: [{\"id\": 54, \"image_id\": 47, \"category_id\": 1, \"bbox\": [90.63, 0.09, 297.56, 501.25], \"area\": 149151.05, \"iscrowd\": 0}, {\"id\": 55, \"image_id\": 47, \"category_id\": 1, \"bbox\": [380.57, 1.1, 634.41, 746.57], \"area\": 473629.57, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 48",
+    "text": "Image ID: 48. Filename: robot_3dde9cd6f1b28735.jpg. Width: 960. Height: 640. Object count: 2. Bounding box annotations: [{\"id\": 56, \"image_id\": 48, \"category_id\": 1, \"bbox\": [434.67, 59.42, 432.39, 575.89], \"area\": 249011.98, \"iscrowd\": 0}, {\"id\": 57, \"image_id\": 48, \"category_id\": 1, \"bbox\": [434.17, 45.96, 521.51, 590.93], \"area\": 308176.52, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 49",
+    "text": "Image ID: 49. Filename: robot_3f895bd48ad277f5.jpg. Width: 814. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 58, \"image_id\": 49, \"category_id\": 1, \"bbox\": [7.91, 3.31, 802.02, 989.96], \"area\": 793967.03, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 50",
+    "text": "Image ID: 50. Filename: robot_404e5b42f25efd78.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 59, \"image_id\": 50, \"category_id\": 1, \"bbox\": [100.86, 0.26, 280.58, 346.01], \"area\": 97083.13, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 51",
+    "text": "Image ID: 51. Filename: robot_423ac0e45bf50e1c.jpg. Width: 1023. Height: 681. Object count: 1. Bounding box annotations: [{\"id\": 60, \"image_id\": 51, \"category_id\": 1, \"bbox\": [543.51, 14.15, 299.32, 607.0], \"area\": 181688.03, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 52",
+    "text": "Image ID: 52. Filename: robot_4285a01c5e6f429b.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 61, \"image_id\": 52, \"category_id\": 1, \"bbox\": [55.24, 13.4, 843.84, 714.55], \"area\": 602970.18, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 53",
+    "text": "Image ID: 53. Filename: robot_428d1e03edc46ed6.jpg. Width: 768. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 62, \"image_id\": 53, \"category_id\": 1, \"bbox\": [65.77, 60.91, 482.82, 747.28], \"area\": 360799.57, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 54",
+    "text": "Image ID: 54. Filename: robot_42bd05540fe3ad12.jpg. Width: 681. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 63, \"image_id\": 54, \"category_id\": 1, \"bbox\": [168.47, 88.1, 492.85, 892.89], \"area\": 440060.41, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 55",
+    "text": "Image ID: 55. Filename: robot_4640691254e7bb66.jpg. Width: 1023. Height: 786. Object count: 2. Bounding box annotations: [{\"id\": 64, \"image_id\": 55, \"category_id\": 1, \"bbox\": [216.03, 146.9, 253.9, 254.27], \"area\": 64559.58, \"iscrowd\": 0}, {\"id\": 65, \"image_id\": 55, \"category_id\": 1, \"bbox\": [559.37, 208.36, 398.42, 336.6], \"area\": 134110.64, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 56",
+    "text": "Image ID: 56. Filename: robot_4759e00dc2d113bb.jpg. Width: 960. Height: 642. Object count: 2. Bounding box annotations: [{\"id\": 66, \"image_id\": 56, \"category_id\": 1, \"bbox\": [1.64, 164.89, 744.21, 471.63], \"area\": 350992.57, \"iscrowd\": 0}, {\"id\": 67, \"image_id\": 56, \"category_id\": 1, \"bbox\": [1.23, 165.76, 743.89, 298.74], \"area\": 222229.17, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 57",
+    "text": "Image ID: 57. Filename: robot_4808f0106b9311bc.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 68, \"image_id\": 57, \"category_id\": 1, \"bbox\": [129.09, 73.47, 693.56, 624.41], \"area\": 433070.68, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 58",
+    "text": "Image ID: 58. Filename: robot_4845c6925b193e1d.jpg. Width: 1024. Height: 680. Object count: 1. Bounding box annotations: [{\"id\": 69, \"image_id\": 58, \"category_id\": 1, \"bbox\": [198.01, 26.96, 381.7, 483.6], \"area\": 184593.82, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 59",
+    "text": "Image ID: 59. Filename: robot_4b3350e45b21948b.jpg. Width: 1024. Height: 683. Object count: 3. Bounding box annotations: [{\"id\": 70, \"image_id\": 59, \"category_id\": 1, \"bbox\": [361.56, 158.95, 616.33, 471.04], \"area\": 290316.51, \"iscrowd\": 0}, {\"id\": 71, \"image_id\": 59, \"category_id\": 1, \"bbox\": [715.86, 248.01, 262.08, 291.56], \"area\": 76411.13, \"iscrowd\": 0}, {\"id\": 72, \"image_id\": 59, \"category_id\": 1, \"bbox\": [73.97, 489.42, 272.26, 149.36], \"area\": 40663.68, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 60",
+    "text": "Image ID: 60. Filename: robot_4bcab814581ceec3.jpg. Width: 960. Height: 720. Object count: 2. Bounding box annotations: [{\"id\": 73, \"image_id\": 60, \"category_id\": 1, \"bbox\": [232.59, 32.53, 583.01, 581.23], \"area\": 338863.02, \"iscrowd\": 0}, {\"id\": 74, \"image_id\": 60, \"category_id\": 1, \"bbox\": [233.2, 37.01, 581.87, 486.37], \"area\": 283001.64, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 61",
+    "text": "Image ID: 61. Filename: robot_5155bd2a50a4ecdb.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 75, \"image_id\": 61, \"category_id\": 1, \"bbox\": [173.82, 64.75, 694.5, 540.59], \"area\": 375441.08, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 62",
+    "text": "Image ID: 62. Filename: robot_527720cc0e9d96c8.jpg. Width: 1024. Height: 690. Object count: 2. Bounding box annotations: [{\"id\": 76, \"image_id\": 62, \"category_id\": 1, \"bbox\": [439.2, 265.33, 222.08, 235.75], \"area\": 52355.12, \"iscrowd\": 0}, {\"id\": 77, \"image_id\": 62, \"category_id\": 1, \"bbox\": [139.64, 0.44, 840.85, 606.73], \"area\": 510169.01, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 63",
+    "text": "Image ID: 63. Filename: robot_54196fcfca2dd23f.jpg. Width: 960. Height: 720. Object count: 2. Bounding box annotations: [{\"id\": 78, \"image_id\": 63, \"category_id\": 1, \"bbox\": [333.99, 198.54, 303.36, 399.0], \"area\": 121040.24, \"iscrowd\": 0}, {\"id\": 79, \"image_id\": 63, \"category_id\": 1, \"bbox\": [0.94, 205.12, 186.68, 271.75], \"area\": 50731.95, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 64",
+    "text": "Image ID: 64. Filename: robot_566a25dbf6bfc0f1.jpg. Width: 774. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 80, \"image_id\": 64, \"category_id\": 1, \"bbox\": [1.48, 0.53, 561.97, 882.47], \"area\": 495919.51, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 65",
+    "text": "Image ID: 65. Filename: robot_5a9a7a198b31a556.jpg. Width: 785. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 81, \"image_id\": 65, \"category_id\": 1, \"bbox\": [34.24, 1.4, 578.33, 1019.51], \"area\": 589611.0, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 66",
+    "text": "Image ID: 66. Filename: robot_64f22e8d3b5fe071.jpg. Width: 1024. Height: 687. Object count: 2. Bounding box annotations: [{\"id\": 82, \"image_id\": 66, \"category_id\": 1, \"bbox\": [326.07, 273.48, 526.46, 226.11], \"area\": 119037.74, \"iscrowd\": 0}, {\"id\": 83, \"image_id\": 66, \"category_id\": 1, \"bbox\": [171.55, 114.0, 679.65, 570.84], \"area\": 387971.72, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 67",
+    "text": "Image ID: 67. Filename: robot_6542e61001579326.jpg. Width: 1024. Height: 749. Object count: 1. Bounding box annotations: [{\"id\": 84, \"image_id\": 67, \"category_id\": 1, \"bbox\": [33.26, 1.19, 986.94, 729.31], \"area\": 719786.88, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 68",
+    "text": "Image ID: 68. Filename: robot_66ef3e3254a3ff17.jpg. Width: 1492. Height: 992. Object count: 3. Bounding box annotations: [{\"id\": 85, \"image_id\": 68, \"category_id\": 1, \"bbox\": [2.15, 77.03, 694.48, 902.27], \"area\": 626608.43, \"iscrowd\": 0}, {\"id\": 86, \"image_id\": 68, \"category_id\": 1, \"bbox\": [476.58, 367.14, 609.37, 622.43], \"area\": 379287.33, \"iscrowd\": 0}, {\"id\": 87, \"image_id\": 68, \"category_id\": 1, \"bbox\": [1074.84, 233.18, 415.61, 749.81], \"area\": 311628.05, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 69",
+    "text": "Image ID: 69. Filename: robot_672e9bf445f7b9ea.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 88, \"image_id\": 69, \"category_id\": 1, \"bbox\": [1.62, 58.81, 1000.2, 600.17], \"area\": 600295.82, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 70",
+    "text": "Image ID: 70. Filename: robot_67f5d9e65107cf78.jpg. Width: 1024. Height: 739. Object count: 1. Bounding box annotations: [{\"id\": 89, \"image_id\": 70, \"category_id\": 1, \"bbox\": [554.36, 80.36, 467.52, 656.43], \"area\": 306893.94, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 71",
+    "text": "Image ID: 71. Filename: robot_6897582dd2718261.jpg. Width: 679. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 90, \"image_id\": 71, \"category_id\": 1, \"bbox\": [13.12, 303.02, 659.33, 543.85], \"area\": 358579.23, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 72",
+    "text": "Image ID: 72. Filename: robot_6a4cd720c5e88970.jpg. Width: 2784. Height: 1848. Object count: 1. Bounding box annotations: [{\"id\": 91, \"image_id\": 72, \"category_id\": 1, \"bbox\": [1882.14, 452.95, 474.97, 747.34], \"area\": 354962.67, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 73",
+    "text": "Image ID: 73. Filename: robot_6ccbe8e3db934b5b.jpg. Width: 1024. Height: 768. Object count: 2. Bounding box annotations: [{\"id\": 92, \"image_id\": 73, \"category_id\": 1, \"bbox\": [467.58, 52.52, 438.88, 695.16], \"area\": 305088.26, \"iscrowd\": 0}, {\"id\": 93, \"image_id\": 73, \"category_id\": 1, \"bbox\": [61.18, 211.57, 465.4, 431.96], \"area\": 201034.79, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 74",
+    "text": "Image ID: 74. Filename: robot_6df6ea6b57313110.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 94, \"image_id\": 74, \"category_id\": 1, \"bbox\": [140.95, 154.25, 880.2, 533.7], \"area\": 469760.85, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 75",
+    "text": "Image ID: 75. Filename: robot_6e22ce5ea61ed976.jpg. Width: 960. Height: 720. Object count: 1. Bounding box annotations: [{\"id\": 95, \"image_id\": 75, \"category_id\": 1, \"bbox\": [74.9, 52.47, 783.69, 646.82], \"area\": 506910.41, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 76",
+    "text": "Image ID: 76. Filename: robot_6f61b32ab8a06309.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 96, \"image_id\": 76, \"category_id\": 1, \"bbox\": [201.81, 65.64, 635.63, 567.59], \"area\": 360777.53, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 77",
+    "text": "Image ID: 77. Filename: robot_71d48f45dd766dd4.jpg. Width: 1023. Height: 891. Object count: 1. Bounding box annotations: [{\"id\": 97, \"image_id\": 77, \"category_id\": 1, \"bbox\": [4.54, 2.2, 1013.7, 886.09], \"area\": 898233.64, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 78",
+    "text": "Image ID: 78. Filename: robot_75b5c141a42614ca.jpg. Width: 1024. Height: 734. Object count: 1. Bounding box annotations: [{\"id\": 98, \"image_id\": 78, \"category_id\": 1, \"bbox\": [3.21, 36.9, 437.49, 677.64], \"area\": 296458.8, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 79",
+    "text": "Image ID: 79. Filename: robot_75c9de3ad0d5829d.jpg. Width: 954. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 99, \"image_id\": 79, \"category_id\": 1, \"bbox\": [9.92, 374.51, 941.87, 644.42], \"area\": 606964.8, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 80",
+    "text": "Image ID: 80. Filename: robot_77ceaaaa1e5ab4d9.jpg. Width: 960. Height: 720. Object count: 1. Bounding box annotations: [{\"id\": 100, \"image_id\": 80, \"category_id\": 1, \"bbox\": [63.38, 4.27, 720.76, 709.16], \"area\": 511133.28, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 81",
+    "text": "Image ID: 81. Filename: robot_7a4545a7ca1deaa1.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 101, \"image_id\": 81, \"category_id\": 1, \"bbox\": [207.26, 82.78, 690.52, 577.4], \"area\": 398703.24, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 82",
+    "text": "Image ID: 82. Filename: robot_7abd44f0f43e1175.jpg. Width: 1023. Height: 740. Object count: 1. Bounding box annotations: [{\"id\": 102, \"image_id\": 82, \"category_id\": 1, \"bbox\": [360.51, 35.24, 431.16, 459.61], \"area\": 198166.64, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 83",
+    "text": "Image ID: 83. Filename: robot_7b5fbe7bbb3591f5.jpg. Width: 685. Height: 1023. Object count: 1. Bounding box annotations: [{\"id\": 103, \"image_id\": 83, \"category_id\": 1, \"bbox\": [144.08, 97.04, 313.65, 826.7], \"area\": 259291.06, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 84",
+    "text": "Image ID: 84. Filename: robot_7bf2e1f7e31fc64b.jpg. Width: 960. Height: 720. Object count: 1. Bounding box annotations: [{\"id\": 104, \"image_id\": 84, \"category_id\": 1, \"bbox\": [138.42, 21.22, 424.54, 696.42], \"area\": 295653.27, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 85",
+    "text": "Image ID: 85. Filename: robot_7c0a438c0bdb2273.jpg. Width: 1024. Height: 674. Object count: 1. Bounding box annotations: [{\"id\": 105, \"image_id\": 85, \"category_id\": 1, \"bbox\": [2.86, 0.63, 667.66, 468.29], \"area\": 312658.73, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 86",
+    "text": "Image ID: 86. Filename: robot_7f13a06bfa3e2daa.jpg. Width: 960. Height: 1280. Object count: 2. Bounding box annotations: [{\"id\": 106, \"image_id\": 86, \"category_id\": 1, \"bbox\": [238.95, 235.91, 613.46, 605.67], \"area\": 371554.07, \"iscrowd\": 0}, {\"id\": 107, \"image_id\": 86, \"category_id\": 1, \"bbox\": [304.81, 237.0, 541.66, 604.88], \"area\": 327641.02, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 87",
+    "text": "Image ID: 87. Filename: robot_81f2564a378db325.jpg. Width: 960. Height: 720. Object count: 3. Bounding box annotations: [{\"id\": 108, \"image_id\": 87, \"category_id\": 1, \"bbox\": [206.82, 117.18, 356.61, 600.99], \"area\": 214318.05, \"iscrowd\": 0}, {\"id\": 109, \"image_id\": 87, \"category_id\": 1, \"bbox\": [500.93, 16.28, 247.19, 245.57], \"area\": 60704.43, \"iscrowd\": 0}, {\"id\": 110, \"image_id\": 87, \"category_id\": 1, \"bbox\": [206.46, 116.35, 720.0, 601.19], \"area\": 432854.58, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 88",
+    "text": "Image ID: 88. Filename: robot_839d81aaa012bbaf.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 111, \"image_id\": 88, \"category_id\": 1, \"bbox\": [464.92, 3.28, 362.93, 505.67], \"area\": 183523.78, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 89",
+    "text": "Image ID: 89. Filename: robot_854a491d8dd1ba00.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 112, \"image_id\": 89, \"category_id\": 1, \"bbox\": [171.9, 1.19, 491.34, 464.38], \"area\": 228171.09, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 90",
+    "text": "Image ID: 90. Filename: robot_87d034ff9bd0b824.jpg. Width: 1280. Height: 960. Object count: 1. Bounding box annotations: [{\"id\": 113, \"image_id\": 90, \"category_id\": 1, \"bbox\": [138.08, 50.28, 761.95, 648.29], \"area\": 493961.6, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 91",
+    "text": "Image ID: 91. Filename: robot_8c706881f79f1a0c.jpg. Width: 1023. Height: 952. Object count: 1. Bounding box annotations: [{\"id\": 114, \"image_id\": 91, \"category_id\": 1, \"bbox\": [170.17, 1.85, 803.26, 919.79], \"area\": 738832.74, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 92",
+    "text": "Image ID: 92. Filename: robot_8ccb4159bcb9a903.jpg. Width: 1024. Height: 683. Object count: 3. Bounding box annotations: [{\"id\": 115, \"image_id\": 92, \"category_id\": 1, \"bbox\": [416.93, 123.12, 184.55, 448.29], \"area\": 82730.91, \"iscrowd\": 0}, {\"id\": 116, \"image_id\": 92, \"category_id\": 1, \"bbox\": [58.92, 299.72, 164.62, 198.87], \"area\": 32738.92, \"iscrowd\": 0}, {\"id\": 117, \"image_id\": 92, \"category_id\": 1, \"bbox\": [506.78, 304.74, 229.65, 314.18], \"area\": 72150.39, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 93",
+    "text": "Image ID: 93. Filename: robot_8e7e46a7984b1765.jpg. Width: 1024. Height: 682. Object count: 1. Bounding box annotations: [{\"id\": 118, \"image_id\": 93, \"category_id\": 1, \"bbox\": [602.33, 231.31, 412.57, 448.06], \"area\": 184854.08, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 94",
+    "text": "Image ID: 94. Filename: robot_8f788d9d04e660bd.jpg. Width: 737. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 119, \"image_id\": 94, \"category_id\": 1, \"bbox\": [225.58, 245.11, 339.38, 578.32], \"area\": 196271.35, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 95",
+    "text": "Image ID: 95. Filename: robot_8fe7a0085c605518.jpg. Width: 1024. Height: 1005. Object count: 2. Bounding box annotations: [{\"id\": 120, \"image_id\": 95, \"category_id\": 1, \"bbox\": [18.14, 251.8, 489.27, 748.05], \"area\": 365993.15, \"iscrowd\": 0}, {\"id\": 121, \"image_id\": 95, \"category_id\": 1, \"bbox\": [499.78, 429.99, 521.73, 571.07], \"area\": 297944.85, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 96",
+    "text": "Image ID: 96. Filename: robot_970fe5fd5a20aa39.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 122, \"image_id\": 96, \"category_id\": 1, \"bbox\": [85.62, 42.35, 824.85, 688.02], \"area\": 567511.52, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 97",
+    "text": "Image ID: 97. Filename: robot_986b53f7c3a80f60.jpg. Width: 1024. Height: 1011. Object count: 1. Bounding box annotations: [{\"id\": 123, \"image_id\": 97, \"category_id\": 1, \"bbox\": [164.56, 146.17, 723.17, 731.21], \"area\": 528789.19, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 98",
+    "text": "Image ID: 98. Filename: robot_9a5801a375198cbc.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 124, \"image_id\": 98, \"category_id\": 1, \"bbox\": [343.19, 18.44, 385.44, 615.49], \"area\": 237237.06, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 99",
+    "text": "Image ID: 99. Filename: robot_9bae9349ad743680.jpg. Width: 1024. Height: 682. Object count: 1. Bounding box annotations: [{\"id\": 125, \"image_id\": 99, \"category_id\": 1, \"bbox\": [633.61, 79.84, 268.08, 443.66], \"area\": 118938.59, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 100",
+    "text": "Image ID: 100. Filename: robot_9efb131c73b15284.jpg. Width: 1023. Height: 782. Object count: 1. Bounding box annotations: [{\"id\": 126, \"image_id\": 100, \"category_id\": 1, \"bbox\": [2.49, 0.61, 984.88, 701.05], \"area\": 690452.88, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 101",
+    "text": "Image ID: 101. Filename: robot_a3ce8c53b91753a4.jpg. Width: 1024. Height: 682. Object count: 1. Bounding box annotations: [{\"id\": 127, \"image_id\": 101, \"category_id\": 1, \"bbox\": [344.79, 88.32, 453.19, 493.76], \"area\": 223766.57, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 102",
+    "text": "Image ID: 102. Filename: robot_a3f382ba1f1445ff.jpg. Width: 762. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 128, \"image_id\": 102, \"category_id\": 1, \"bbox\": [44.33, 0.66, 685.63, 1020.94], \"area\": 699986.39, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 103",
+    "text": "Image ID: 103. Filename: robot_a45abd94b91934b5.jpg. Width: 1023. Height: 681. Object count: 1. Bounding box annotations: [{\"id\": 129, \"image_id\": 103, \"category_id\": 1, \"bbox\": [2.49, 0.18, 579.8, 402.8], \"area\": 233538.57, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 104",
+    "text": "Image ID: 104. Filename: robot_a48c3f1f46f61570.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 130, \"image_id\": 104, \"category_id\": 1, \"bbox\": [70.47, 9.48, 819.59, 669.76], \"area\": 548923.18, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 105",
+    "text": "Image ID: 105. Filename: robot_a5215012721a6afd.jpg. Width: 2048. Height: 1363. Object count: 1. Bounding box annotations: [{\"id\": 131, \"image_id\": 105, \"category_id\": 1, \"bbox\": [577.22, 2.89, 954.55, 1342.78], \"area\": 1281743.68, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 106",
+    "text": "Image ID: 106. Filename: robot_a5ea83f99f28da34.jpg. Width: 4000. Height: 3000. Object count: 1. Bounding box annotations: [{\"id\": 132, \"image_id\": 106, \"category_id\": 1, \"bbox\": [1035.8, 622.54, 921.7, 1492.13], \"area\": 1375293.5, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 107",
+    "text": "Image ID: 107. Filename: robot_a73e1a942b5f556f.jpg. Width: 888. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 133, \"image_id\": 107, \"category_id\": 1, \"bbox\": [2.34, 6.99, 881.84, 1013.09], \"area\": 893383.24, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 108",
+    "text": "Image ID: 108. Filename: robot_a90d1724dff25823.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 134, \"image_id\": 108, \"category_id\": 1, \"bbox\": [2.3, 1.05, 466.48, 638.14], \"area\": 297676.9, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 109",
+    "text": "Image ID: 109. Filename: robot_a9fe16ddb0d4b6f8.jpg. Width: 768. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 135, \"image_id\": 109, \"category_id\": 1, \"bbox\": [205.58, 135.66, 391.67, 885.4], \"area\": 346784.46, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 110",
+    "text": "Image ID: 110. Filename: robot_b55555308175c547.jpg. Width: 896. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 136, \"image_id\": 110, \"category_id\": 1, \"bbox\": [64.82, 109.8, 758.21, 872.29], \"area\": 661381.29, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 111",
+    "text": "Image ID: 111. Filename: robot_b55a44cb13b59a3c.jpg. Width: 1024. Height: 682. Object count: 1. Bounding box annotations: [{\"id\": 137, \"image_id\": 111, \"category_id\": 1, \"bbox\": [3.81, 3.51, 478.78, 362.79], \"area\": 173696.47, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 112",
+    "text": "Image ID: 112. Filename: robot_b68fe50adf70a7a7.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 138, \"image_id\": 112, \"category_id\": 1, \"bbox\": [308.0, 146.36, 713.91, 539.72], \"area\": 385312.9, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 113",
+    "text": "Image ID: 113. Filename: robot_b7c0f9d4da21e782.jpg. Width: 1024. Height: 680. Object count: 1. Bounding box annotations: [{\"id\": 139, \"image_id\": 113, \"category_id\": 1, \"bbox\": [56.97, 88.93, 898.53, 588.55], \"area\": 528826.2, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 114",
+    "text": "Image ID: 114. Filename: robot_b854f2a92a10ad18.jpg. Width: 1024. Height: 748. Object count: 1. Bounding box annotations: [{\"id\": 140, \"image_id\": 114, \"category_id\": 1, \"bbox\": [45.71, 1.98, 884.02, 709.38], \"area\": 627111.63, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 115",
+    "text": "Image ID: 115. Filename: robot_b97c381fc0afdf0b.jpg. Width: 1024. Height: 690. Object count: 1. Bounding box annotations: [{\"id\": 141, \"image_id\": 115, \"category_id\": 1, \"bbox\": [126.0, 27.13, 836.5, 591.28], \"area\": 494603.75, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 116",
+    "text": "Image ID: 116. Filename: robot_bbe0f56c0a8d779d.jpg. Width: 1024. Height: 838. Object count: 1. Bounding box annotations: [{\"id\": 142, \"image_id\": 116, \"category_id\": 1, \"bbox\": [10.61, 15.54, 689.92, 819.54], \"area\": 565413.69, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 117",
+    "text": "Image ID: 117. Filename: robot_bd553e9df247dd8f.jpg. Width: 683. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 143, \"image_id\": 117, \"category_id\": 1, \"bbox\": [321.29, 667.14, 333.18, 354.1], \"area\": 117981.2, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 118",
+    "text": "Image ID: 118. Filename: robot_be681c7aca3acee8.jpg. Width: 768. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 144, \"image_id\": 118, \"category_id\": 1, \"bbox\": [259.84, 66.72, 370.42, 954.05], \"area\": 353402.14, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 119",
+    "text": "Image ID: 119. Filename: robot_bee98b6925c116d4.jpg. Width: 963. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 145, \"image_id\": 119, \"category_id\": 1, \"bbox\": [9.78, 18.29, 947.01, 988.36], \"area\": 935986.64, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 120",
+    "text": "Image ID: 120. Filename: robot_c0150c11f1002595.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 146, \"image_id\": 120, \"category_id\": 1, \"bbox\": [448.1, 155.58, 160.65, 276.77], \"area\": 44462.44, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 121",
+    "text": "Image ID: 121. Filename: robot_c3a2d6123243c437.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 147, \"image_id\": 121, \"category_id\": 1, \"bbox\": [100.06, 114.51, 379.96, 626.09], \"area\": 237888.5, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 122",
+    "text": "Image ID: 122. Filename: robot_c446185d7c671d13.jpg. Width: 960. Height: 1440. Object count: 1. Bounding box annotations: [{\"id\": 148, \"image_id\": 122, \"category_id\": 1, \"bbox\": [158.36, 131.07, 746.69, 1041.21], \"area\": 777467.91, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 123",
+    "text": "Image ID: 123. Filename: robot_c76ac8f39aeb9f56.jpg. Width: 768. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 149, \"image_id\": 123, \"category_id\": 1, \"bbox\": [62.51, 72.54, 560.25, 881.44], \"area\": 493827.76, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 124",
+    "text": "Image ID: 124. Filename: robot_c87583873deed9ff.jpg. Width: 984. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 150, \"image_id\": 124, \"category_id\": 1, \"bbox\": [128.22, 26.84, 615.95, 979.97], \"area\": 603611.66, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 125",
+    "text": "Image ID: 125. Filename: robot_c9daab12470c62bb.jpg. Width: 1024. Height: 767. Object count: 1. Bounding box annotations: [{\"id\": 151, \"image_id\": 125, \"category_id\": 1, \"bbox\": [3.3, 1.61, 1017.31, 763.24], \"area\": 776446.67, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 126",
+    "text": "Image ID: 126. Filename: robot_d02cc060eb5f81a8.jpg. Width: 678. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 152, \"image_id\": 126, \"category_id\": 1, \"bbox\": [19.47, 14.9, 419.36, 998.69], \"area\": 418815.09, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 127",
+    "text": "Image ID: 127. Filename: robot_d0d14e8f95b787b2.jpg. Width: 3024. Height: 4032. Object count: 1. Bounding box annotations: [{\"id\": 153, \"image_id\": 127, \"category_id\": 1, \"bbox\": [692.64, 214.8, 1559.34, 3542.7], \"area\": 5524284.93, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 128",
+    "text": "Image ID: 128. Filename: robot_d56140f1613233dd.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 154, \"image_id\": 128, \"category_id\": 1, \"bbox\": [1.25, 1.34, 422.84, 679.34], \"area\": 287256.7, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 129",
+    "text": "Image ID: 129. Filename: robot_d803cdbe76a96908.jpg. Width: 960. Height: 640. Object count: 2. Bounding box annotations: [{\"id\": 155, \"image_id\": 129, \"category_id\": 1, \"bbox\": [178.34, 108.83, 391.98, 528.55], \"area\": 207178.33, \"iscrowd\": 0}, {\"id\": 156, \"image_id\": 129, \"category_id\": 1, \"bbox\": [3.54, 2.07, 953.31, 634.97], \"area\": 605318.55, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 130",
+    "text": "Image ID: 130. Filename: robot_d8e42bafe3320075.jpg. Width: 1024. Height: 768. Object count: 2. Bounding box annotations: [{\"id\": 157, \"image_id\": 130, \"category_id\": 1, \"bbox\": [2.38, 155.72, 1018.12, 610.12], \"area\": 621175.19, \"iscrowd\": 0}, {\"id\": 158, \"image_id\": 130, \"category_id\": 1, \"bbox\": [149.5, 168.14, 169.82, 294.23], \"area\": 49966.57, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 131",
+    "text": "Image ID: 131. Filename: robot_dc4dada41c7488d6.jpg. Width: 1024. Height: 648. Object count: 1. Bounding box annotations: [{\"id\": 159, \"image_id\": 131, \"category_id\": 1, \"bbox\": [2.02, 2.36, 1018.9, 603.0], \"area\": 614394.56, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 132",
+    "text": "Image ID: 132. Filename: robot_dcf1fb38a0ad6486.jpg. Width: 1024. Height: 699. Object count: 2. Bounding box annotations: [{\"id\": 160, \"image_id\": 132, \"category_id\": 1, \"bbox\": [6.93, 164.47, 224.03, 210.49], \"area\": 47155.88, \"iscrowd\": 0}, {\"id\": 161, \"image_id\": 132, \"category_id\": 1, \"bbox\": [482.88, 137.84, 365.0, 558.47], \"area\": 203841.68, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 133",
+    "text": "Image ID: 133. Filename: robot_dee6299429b5fbed.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 162, \"image_id\": 133, \"category_id\": 1, \"bbox\": [200.15, 0.4, 821.37, 514.93], \"area\": 422953.65, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 134",
+    "text": "Image ID: 134. Filename: robot_e4b6e96fdcb3884c.jpg. Width: 1024. Height: 682. Object count: 1. Bounding box annotations: [{\"id\": 163, \"image_id\": 134, \"category_id\": 1, \"bbox\": [247.23, 264.8, 360.47, 385.26], \"area\": 138875.84, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 135",
+    "text": "Image ID: 135. Filename: robot_e4e70485e67a26a1.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 164, \"image_id\": 135, \"category_id\": 1, \"bbox\": [516.52, 109.71, 234.39, 194.39], \"area\": 45562.32, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 136",
+    "text": "Image ID: 136. Filename: robot_e4fcffceeb6b043d.jpg. Width: 1024. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 165, \"image_id\": 136, \"category_id\": 1, \"bbox\": [37.26, 187.6, 867.26, 770.49], \"area\": 668213.71, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 137",
+    "text": "Image ID: 137. Filename: robot_e58aab652f3c221b.jpg. Width: 960. Height: 720. Object count: 1. Bounding box annotations: [{\"id\": 166, \"image_id\": 137, \"category_id\": 1, \"bbox\": [2.51, 2.22, 906.56, 705.37], \"area\": 639465.04, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 138",
+    "text": "Image ID: 138. Filename: robot_e6ed6f17a4cced02.jpg. Width: 682. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 167, \"image_id\": 138, \"category_id\": 1, \"bbox\": [198.77, 145.53, 261.25, 602.07], \"area\": 157292.86, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 139",
+    "text": "Image ID: 139. Filename: robot_e77b236afe0ba262.jpg. Width: 1024. Height: 768. Object count: 1. Bounding box annotations: [{\"id\": 168, \"image_id\": 139, \"category_id\": 1, \"bbox\": [145.98, 354.0, 327.73, 368.66], \"area\": 120822.62, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 140",
+    "text": "Image ID: 140. Filename: robot_e834c7a951a2e763.jpg. Width: 768. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 169, \"image_id\": 140, \"category_id\": 1, \"bbox\": [198.88, 52.66, 338.27, 950.85], \"area\": 321646.82, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 141",
+    "text": "Image ID: 141. Filename: robot_e9621718cfb1f3a3.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 170, \"image_id\": 141, \"category_id\": 1, \"bbox\": [1.57, 0.4, 454.66, 553.25], \"area\": 251538.29, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 142",
+    "text": "Image ID: 142. Filename: robot_e9a3d0c631222bf6.jpg. Width: 1023. Height: 681. Object count: 3. Bounding box annotations: [{\"id\": 171, \"image_id\": 142, \"category_id\": 1, \"bbox\": [4.55, 1.43, 1014.27, 677.12], \"area\": 686783.01, \"iscrowd\": 0}, {\"id\": 172, \"image_id\": 142, \"category_id\": 1, \"bbox\": [273.23, 3.11, 747.1, 675.65], \"area\": 504775.07, \"iscrowd\": 0}, {\"id\": 173, \"image_id\": 142, \"category_id\": 1, \"bbox\": [404.6, 16.2, 615.57, 663.02], \"area\": 408139.73, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 143",
+    "text": "Image ID: 143. Filename: robot_eafaa590c0d93a15.jpg. Width: 960. Height: 640. Object count: 2. Bounding box annotations: [{\"id\": 174, \"image_id\": 143, \"category_id\": 1, \"bbox\": [195.96, 223.08, 296.85, 413.57], \"area\": 122768.96, \"iscrowd\": 0}, {\"id\": 175, \"image_id\": 143, \"category_id\": 1, \"bbox\": [164.81, 177.34, 326.78, 459.82], \"area\": 150261.7, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 144",
+    "text": "Image ID: 144. Filename: robot_f4c45089967d0864.jpg. Width: 768. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 176, \"image_id\": 144, \"category_id\": 1, \"bbox\": [231.76, 189.13, 232.81, 595.85], \"area\": 138721.73, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 145",
+    "text": "Image ID: 145. Filename: robot_f877930bd34aecca.jpg. Width: 681. Height: 1023. Object count: 1. Bounding box annotations: [{\"id\": 177, \"image_id\": 145, \"category_id\": 1, \"bbox\": [372.21, 402.03, 155.18, 129.98], \"area\": 20169.87, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 146",
+    "text": "Image ID: 146. Filename: robot_f88b1a381afc3801.jpg. Width: 1024. Height: 683. Object count: 1. Bounding box annotations: [{\"id\": 178, \"image_id\": 146, \"category_id\": 1, \"bbox\": [3.04, 1.42, 1017.09, 678.86], \"area\": 690455.61, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 147",
+    "text": "Image ID: 147. Filename: robot_f9690df54586d877.jpg. Width: 960. Height: 686. Object count: 2. Bounding box annotations: [{\"id\": 179, \"image_id\": 147, \"category_id\": 1, \"bbox\": [201.98, 33.78, 756.1, 437.04], \"area\": 330444.39, \"iscrowd\": 0}, {\"id\": 180, \"image_id\": 147, \"category_id\": 1, \"bbox\": [319.35, 36.18, 638.93, 424.99], \"area\": 271541.58, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 148",
+    "text": "Image ID: 148. Filename: robot_fab85516038c77b1.jpg. Width: 757. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 181, \"image_id\": 148, \"category_id\": 1, \"bbox\": [318.25, 446.37, 260.77, 514.65], \"area\": 134206.2, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 149",
+    "text": "Image ID: 149. Filename: robot_fb773c88fd283f7e.jpg. Width: 680. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 182, \"image_id\": 149, \"category_id\": 1, \"bbox\": [61.27, 167.64, 585.75, 540.83], \"area\": 316793.18, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "COCO Image 150",
+    "text": "Image ID: 150. Filename: robot_ff8c1faf048e0834.jpg. Width: 768. Height: 1024. Object count: 1. Bounding box annotations: [{\"id\": 183, \"image_id\": 150, \"category_id\": 1, \"bbox\": [2.51, 1.29, 762.69, 992.65], \"area\": 757087.85, \"iscrowd\": 0}]"
+  },
+  {
+    "source": "Training Epoch 1",
+    "text": "Baseline Faster R-CNN training. Epoch: 1. Training loss: 1.150992. Validation loss: 0.687335. Learning rate: 0.001."
+  },
+  {
+    "source": "Training Epoch 2",
+    "text": "Baseline Faster R-CNN training. Epoch: 2. Training loss: 1.023958. Validation loss: 1.117489. Learning rate: 0.001."
+  },
+  {
+    "source": "Training Epoch 3",
+    "text": "Baseline Faster R-CNN training. Epoch: 3. Training loss: 1.168226. Validation loss: 1.033010. Learning rate: 0.001."
+  },
+  {
+    "source": "Training Epoch 4",
+    "text": "Baseline Faster R-CNN training. Epoch: 4. Training loss: 1.147237. Validation loss: 1.172143. Learning rate: 0.001."
+  },
+  {
+    "source": "Training Epoch 5",
+    "text": "Baseline Faster R-CNN training. Epoch: 5. Training loss: 1.261265. Validation loss: 1.036787. Learning rate: 0.001."
+  },
+  {
+    "source": "Training Epoch 6",
+    "text": "Baseline Faster R-CNN training. Epoch: 6. Training loss: 1.082043. Validation loss: 1.242529. Learning rate: 0.0005."
+  },
+  {
+    "source": "Training Epoch 7",
+    "text": "Baseline Faster R-CNN training. Epoch: 7. Training loss: 0.993178. Validation loss: 1.293084. Learning rate: 0.0005."
+  },
+  {
+    "source": "Training Epoch 8",
+    "text": "Baseline Faster R-CNN training. Epoch: 8. Training loss: 1.007196. Validation loss: 1.508880. Learning rate: 0.0005."
+  },
+  {
+    "source": "Training Epoch 9",
+    "text": "Baseline Faster R-CNN training. Epoch: 9. Training loss: 1.056114. Validation loss: 1.535930. Learning rate: 0.0005."
+  },
+  {
+    "source": "Training Epoch 10",
+    "text": "Baseline Faster R-CNN training. Epoch: 10. Training loss: 0.920443. Validation loss: 1.502557. Learning rate: 0.0005."
+  },
+  {
+    "source": "Baseline Model Evaluation",
+    "text": "{\"mAP_50_95\": 0.19030738198436659, \"mAP_50\": 0.4326595670130473, \"mAP_75\": 0.13057596345253503, \"Precision\": 0.3611111111111111, \"Recall\": 0.48148148148148145, \"F1_Score\": 0.4126984126984127, \"True_Positives\": 13, \"False_Positives\": 23, \"False_Negatives\": 14, \"Test_Images\": 23}"
+  },
+  {
+    "source": "Custom CNN Epoch 1",
+    "text": "Custom CNN trained from scratch. Epoch: 1. Training loss: 1.100577. Validation loss: 1.015192. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 2",
+    "text": "Custom CNN trained from scratch. Epoch: 2. Training loss: 0.967249. Validation loss: 1.187129. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 3",
+    "text": "Custom CNN trained from scratch. Epoch: 3. Training loss: 0.881929. Validation loss: 2.276046. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 4",
+    "text": "Custom CNN trained from scratch. Epoch: 4. Training loss: 0.861153. Validation loss: 0.958615. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 5",
+    "text": "Custom CNN trained from scratch. Epoch: 5. Training loss: 0.820872. Validation loss: 0.869542. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 6",
+    "text": "Custom CNN trained from scratch. Epoch: 6. Training loss: 0.787412. Validation loss: 0.823248. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 7",
+    "text": "Custom CNN trained from scratch. Epoch: 7. Training loss: 0.762314. Validation loss: 0.682307. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 8",
+    "text": "Custom CNN trained from scratch. Epoch: 8. Training loss: 0.722647. Validation loss: 0.799404. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 9",
+    "text": "Custom CNN trained from scratch. Epoch: 9. Training loss: 0.794249. Validation loss: 0.927470. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 10",
+    "text": "Custom CNN trained from scratch. Epoch: 10. Training loss: 0.758149. Validation loss: 0.674328. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 11",
+    "text": "Custom CNN trained from scratch. Epoch: 11. Training loss: 0.779018. Validation loss: 0.730137. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 12",
+    "text": "Custom CNN trained from scratch. Epoch: 12. Training loss: 0.669026. Validation loss: 0.710398. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 13",
+    "text": "Custom CNN trained from scratch. Epoch: 13. Training loss: 0.700127. Validation loss: 0.640111. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 14",
+    "text": "Custom CNN trained from scratch. Epoch: 14. Training loss: 0.659929. Validation loss: 0.608460. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 15",
+    "text": "Custom CNN trained from scratch. Epoch: 15. Training loss: 0.682067. Validation loss: 0.643183. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 16",
+    "text": "Custom CNN trained from scratch. Epoch: 16. Training loss: 0.647468. Validation loss: 0.656776. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 17",
+    "text": "Custom CNN trained from scratch. Epoch: 17. Training loss: 0.695399. Validation loss: 0.655508. Learning rate: 0.001."
+  },
+  {
+    "source": "Custom CNN Epoch 18",
+    "text": "Custom CNN trained from scratch. Epoch: 18. Training loss: 0.659036. Validation loss: 0.751548. Learning rate: 0.0005."
+  },
+  {
+    "source": "Custom CNN Epoch 19",
+    "text": "Custom CNN trained from scratch. Epoch: 19. Training loss: 0.685589. Validation loss: 0.684384. Learning rate: 0.0005."
+  },
+  {
+    "source": "Custom CNN Epoch 20",
+    "text": "Custom CNN trained from scratch. Epoch: 20. Training loss: 0.629813. Validation loss: 0.677481. Learning rate: 0.0005."
+  },
+  {
+    "source": "Custom CNN Epoch 21",
+    "text": "Custom CNN trained from scratch. Epoch: 21. Training loss: 0.600440. Validation loss: 0.717510. Learning rate: 0.0005."
+  },
+  {
+    "source": "Custom CNN Evaluation",
+    "text": "{\"mAP_50_95\": 0.056458868002993684, \"mAP_50\": 0.28486582199015387, \"mAP_75\": 0.0, \"Precision\": 0.11392405063291139, \"Recall\": 0.6666666666666666, \"F1_Score\": 0.19459459459459455, \"True_Positives\": 18, \"False_Positives\": 140, \"False_Negatives\": 9, \"Test_Images\": 23, \"Best_Epoch\": 14, \"Best_Validation_Loss\": 0.6084604263305664, \"Epochs_Completed\": 21}"
+  },
+  {
+    "source": "Final Model Comparison",
+    "text": "         Metric  Faster_R_CNN  Custom_CNN  Difference\n      mAP_50_95      0.190307    0.056459   -0.133849\n         mAP_50      0.432660    0.284866   -0.147794\n         mAP_75      0.130576    0.000000   -0.130576\n      Precision      0.361111    0.113924   -0.247187\n         Recall      0.481481    0.666667    0.185185\n       F1_Score      0.412698    0.194595   -0.218104\n True_Positives     13.000000   18.000000    5.000000\nFalse_Positives     23.000000  140.000000  117.000000\nFalse_Negatives     14.000000    9.000000   -5.000000\nCustom CNN was trained from scratch. It achieved higher recall but lower precision and mAP than the pretrained baseline. False positives remain a major limitation. Evaluation uses automatically generated annotations."
+  }
+]
